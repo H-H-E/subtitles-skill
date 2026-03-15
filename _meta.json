@@ -1,0 +1,7 @@
+{
+  "name": "subtitles",
+  "description": "Find, download, and auto-pair subtitles for movies and TV shows",
+  "emoji": "📝",
+  "tags": ["subtitles", "srt", "video", "media", "movies", "tv-shows", "opensubtitles"],
+  "version": "1.0.0"
+}
